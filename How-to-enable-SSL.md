@@ -1,0 +1,21 @@
+# Certificate Setup
+1. Obtain certificate (either official or self-signed). It comes in pfx format. This certificate file includes both private and public certs.
+    Note: Only difference between trustStore and keyStore is what they store and there purpose. In SSL handshake purpose of trustStore is to verify credentials and purpose of keyStore is to provide credential.
+
+2. For ActiveMQ: https://access.redhat.com/site/documentation/en-US/Fuse_ESB/4.4.1/html-single/ActiveMQ_Security_Guide/index.html#CreateCerts
+
+3. On Key and Trust stores: http://javarevisited.blogspot.com/2012/09/difference-between-truststore-vs-keyStore-Java-SSL.html#ixzz2tRwHfM3q
+
+4. Downloaded KeyStore Explorer GUI (open source) tool. http://keystore-explorer.sourceforge.net/downloads.php
+
+## Create Broker keystore (no need for keytrust on the broker).
+1. renamed default broker.ks file provided in /conf directory to MQTTBroker.ks
+2. Open mqtt_broker.ks and delete outdated certificate 
+3. Import to mqtt_broker.ks PKF file which includes both Private and Public keys.
+  
+## Create Client keytrust (no need for keystore on the client). 
+1. Using KeyStore Explorer create BKS type store MQTTClient.bks 
+   Bouncy Castle - https://www.bouncycastle.org)
+2. Extract public certificate from PKF in PEM format using eithr KeyStore Explorer or keytool command:
+      keytool -export -alias client_cert -keystore MQTTBroker.ks -file cert_for_client
+3. Import using KeyStore Explorer new exported broker public certificate to MQTTClient.bks
