@@ -35,9 +35,9 @@
 ## Enable SSL support in the mqtt android client
 1. Copy keytrust store to be used by client (AABClient.bks) into Assets folder
 2. Update String resources
-   a. brokerURL - needs to be starting with SSL.
-   b. SSLClientStore - name of the keytrust file to be used by client (AABClient.bks)
-   c. SSLClientStoragePswd - password for client keytrust file
+    a. brokerURL - needs to be starting with SSL.
+    b. SSLClientStore - name of the keytrust file to be used by client (AABClient.bks)
+    c. SSLClientStoragePswd - password for client keytrust file
 
 
 
