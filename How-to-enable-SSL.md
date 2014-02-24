@@ -30,11 +30,11 @@
    </sslContext>
 
 2. Changed SSL configuration for MQTT connection: 
-     <transportConnector name="mqtt+nio" uri="mqtt+nio+ssl://0.0.0.0:1883?/> 
+         transportConnector name="mqtt+nio" uri="mqtt+nio+ssl://0.0.0.0:1883?
 
 ## Enable SSL support in the mqtt android client
 1. Copy keytrust store to be used by client (AABClient.bks) into Assets folder
-1. Update String resources
+2. Update String resources
    a. brokerURL - needs to be starting with SSL.
    b. SSLClientStore - name of the keytrust file to be used by client (AABClient.bks)
    c. SSLClientStoragePswd - password for client keytrust file
