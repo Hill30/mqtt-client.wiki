@@ -19,3 +19,15 @@
 2. Extract public certificate from PKF in PEM format using eithr KeyStore Explorer or keytool command:
       keytool -export -alias client_cert -keystore MQTTBroker.ks -file cert_for_client
 3. Import using KeyStore Explorer new exported broker public certificate to MQTTClient.bks
+
+## Enable SSL support in the broker
+1. Ass SSL context following instructions on:
+      https://activemq.apache.org/how-do-i-use-ssl.html
+2. Remove Trust store from configuration. It's used only for dual-side SSL authentication.
+   <sslContext>
+     <sslContext keyStore="file:${activemq.base}/conf/AABBroker.ks"
+                 keyStorePassword="password"/>
+     </sslContext>
+
+2. Changed SSL configuration for MQTT:
+     <transportConnector name="mqtt+nio" uri="mqtt+nio+ssl://0.0.0.0:1883?/> 
