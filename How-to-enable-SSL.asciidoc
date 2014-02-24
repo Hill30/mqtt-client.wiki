@@ -27,7 +27,7 @@
    <sslContext>
      <sslContext keyStore="file:${activemq.base}/conf/AABBroker.ks"
                  keyStorePassword="password"/>
-     </sslContext>
+   </sslContext>
 
 2. Changed SSL configuration for MQTT:
      <transportConnector name="mqtt+nio" uri="mqtt+nio+ssl://0.0.0.0:1883?/> 
