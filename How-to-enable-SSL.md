@@ -39,5 +39,8 @@
     b. SSLClientStore - name of the keytrust file to be used by client (AABClient.bks)
     c. SSLClientStoragePswd - password for client keytrust file
 
+## For Debugging
+1. Set for transpontConnection trace=true
+2. In Broker start=up file (activemq.bat) add SSL debugging option: SET ACTIVEMQ_DEBUG_OPTS=-Djavax.net.debug=ssl
 
 
