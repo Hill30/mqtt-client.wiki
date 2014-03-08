@@ -1,6 +1,6 @@
 # Certificate Setup
 1. Obtain certificate (either official or self-signed). It comes in pfx format. This certificate file includes both private and public keys.
-    Note: The only difference between trustStore and keyStore is what the purpose they are used for. In SSL handshake purpose of trustStore is to provide keys to verify credentials against. and purpose of keyStore is to provide credentials for verification for the other side.
+    Note: The only difference between trustStore and keyStore is the purpose they are used for. In SSL handshake purpose of trustStore is to provide keys to verify credentials against. and purpose of keyStore is to provide credentials for verification for the other side.
 
 2. For ActiveMQ: https://access.redhat.com/site/documentation/en-US/Fuse_ESB/4.4.1/html-single/ActiveMQ_Security_Guide/index.html#CreateCerts
 
