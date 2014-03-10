@@ -59,7 +59,7 @@ KeyStore Explorer GUI (open source) tool can be downloaded [here](http://keystor
 ## For Debugging
 1. Turn on tracing 
 ```    
-    <transportConnector trace="true"
+    <transportConnector ...  trace="true"...
 ```
 2. In Broker startup file (activemq.bat) add SSL debugging option: 
 ```
