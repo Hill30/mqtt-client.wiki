@@ -71,6 +71,8 @@ in file `mqtt-client/mqttClient/src/main/res/values/strings.xml` are empty
 
 [On Key and Trust stores:](http://javarevisited.blogspot.com/2012/09/difference-between-truststore-vs-keyStore-Java-SSL.html#ixzz2tRwHfM3q)
 
+[SSLUseCerts:](https://access.redhat.com/documentation/en-US/Fuse_ESB_Enterprise/7.1/html/ActiveMQ_Security_Guide/files/SSLUseCerts.html)
+
 ## For Debugging
 1. Turn on tracing 
 ```    
